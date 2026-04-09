@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pnpm --version)",
+      "Bash(git --version)",
+      "Bash(pnpm create:*)",
+      "Bash(pnpm build:*)",
+      "Bash(pnpm install:*)",
+      "Bash(python -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\('next:', d['dependencies'].get\\('next','?'\\), 'react:', d['dependencies'].get\\('react','?'\\)\\)\")",
+      "Bash(mv .gitignore README.md eslint.config.mjs next-env.d.ts next.config.ts package.json pnpm-lock.yaml tsconfig.json ../)",
+      "Bash(cp -r node_modules ../node_modules)",
+      "Bash(cp -r public ../public)",
+      "Bash(cp -r src ../src)",
+      "Bash(printf '20\\\\n')"
+    ]
+  }
+}
