@@ -1,0 +1,717 @@
+Recruiting & Network
+Athlete Replay Prospect Division
+
+Programs
+Coaches are invited to create a Program Account on Athlete Replay to simplify recruiting. By entering your program’s identity, roster needs, and transfer context, Athlete Replay provides the tools needed to approach recruiting conversations with context before the first call is ever made. Instead of navigating hundreds of emails, coaches can log into the Prospect Network to view current, opted-in Prospect Cards and focus on athletes who align with their program’s needs. Athlete Replay is built to save time, and support more intentional recruiting decisions.
+
+Recruiting often breaks down when expectations are unclear. Athletes may be promised roles or opportunities that change once the season begins, while coaches may recruit based on hype, or biased evaluations that do not translate to their program. Athlete Replay Prospect Network works to reduce these disconnects. Our Prospect Evaluator provides neutral, film-based breakdowns of athletes focused on role, impact, and fit. Without ranking, projections or bias. By grounding recruiting conversations in transparency rather than assumption, we aim to support better alignment, fewer mismatches, and stronger long-term player-coach relationships.
+
+Prospect Network: The engine of modern recruiting within Athlete Replay. It is an opt-in network designed to bring transparency to recruiting from both the student-athletes and program perspective. Through the Prospect Network, athletes and coaches engage with recruiting intentionally. Student-athletes control when they are visible and ensure their Prospect Cards reflects their current status. Programs gain access to current, relevant profiles that align with their needs before the first conversation. By replacing inbox overload with structured discovery, the Prospect Network helps coaches find what they need faster and allows athletes to be evaluated in proper context. The result is more efficient recruiting, clearer expectations, and better use of time on both sides.
+
+Paid Product
+Prospect Evaluation
+Review of 6 full-game films across a season
+2 pre-season full game links
+2 mid-season full game links
+2 post-season full game links (or 4 mid-season if they didn’t make it to post-season)
+Evaluation focused on:
+role
+usage
+impact
+consistency
+adaptability across the season
+Pattern recognition over time
+contextual framing
+neutral, coach-readable terminology
+internal QA for review for consistency and ethics
+Paying for:
+Trained human eval (no ai)
+Time-intensive film review
+Professional translation into recruiting language (you’d be surprised how many players don’t know basketball terminology)
+Credible, neutral representation
+Verified recruiting identity inside Athlete Replay
+Appropraite For:
+Those who:
+Before activ recruiting
+After a permanent role change
+After transferring programs
+After a full competitive season
+When reopening recruiting
+Is repeatable, but only when the context change is meaningful
+Prospect Card: The dynamic, always updating card
+Recruiting profile within Athlete Replay
+Created and updated by a Prospect Evaluator
+Owned by the athlete
+Visible to coaches only when the athlete opts in
+only object that appears in the prospect network
+Is:
+Evaluator-authored
+role-first
+contextual
+season-aware
+trust-building for coaches
+Contains:
+Athlete-authored
+Athlete name
+sport and positions
+height and weight
+current school
+conference / region
+academic standing
+transfer intent
+recruiting status
+Eval-authored
+Primary role description
+How the athlete creates value
+What shows up consistenly on film
+Where the athlete is most effective
+high-level fit indicators
+Role changes over the season
+Usage shifts
+Injury context
+Links to full-game film anchored to evaluated seasons
+
+Student-Athlete Database: A searchable database of current, opted-in student athletes with competed Prospect Packages.
+Program Creates a Program Account
+Entered identity, values, transfer openness, and roles needed
+Free-text fields
+Program Opts into the Prospect Network
+Only opted-in programs can access the Student-Athlete Database
+Only athletes who opt-in are visible
+Program Searches the Student-Athlete Database
+Search functions like a document search (keyword / phrase-based)
+Coaches can:
+Search by role: (ex. 3-and-D, pass-first, defensive-minded)
+Filter by sport, position, class year, and transfer status
+Narrow results by region or level
+Results show Prospect Cards Only
+Each result is a Prospect Card, not a profile feed
+Cards include:
+Role and impact summary
+System-level fit indicators
+Film links / stats
+Academic and transfer context
+Coaches Reviews and Decides
+Coaches review the Prospect Card
+If interested, coaches can favorite, or initiate contact:
+in-app
+email
+phone
+Status Control for Current Data
+Athletes can toggle:
+Active (Visible, uncommitted, exploring)
+Inactive (Committed, signed, or paused)
+Signed athletes do not appear in the database
+
+Program Database: A directory of JUCO and 4-year programs that student-athletes use to explore, filter and shortlist schools before outreach or Prospect Network opt-in
+Athletes View Program Profiles
+Program view shows:
+Program identity, and values
+Roster needs
+Transfer context
+Academic priorities
+Contact preferences
+Athletes build a Best-Fit Shortlist
+Athletes save programs to a private Best-Fit list
+Athletes can add internal notes and status
+Private
+Examples
+Use‑Case Scenario: High School Senior, No Offers
+Athlete Background
+Name: Lani Holloway
+Sport: Women’s Basketball
+Current Level: High School
+Status: Senior
+Height: 5’9
+Position: Guard
+Season Outcome: Season ended in early February. Team did not make playoffs.
+Offers: None
+Lani knows she has skill, but she doesn’t know:
+what level she realistically fits
+what role she projects into
+how to approach colleges
+what coaches might actually value about her game
+Her parents don’t know either. Recruiting feels over.
+They find Athlete Replay and decide to try.
+
+Step 1: Lani Creates an Athlete Replay Account
+Lani signs up and sets her basic context:
+Sport: Women’s Basketball
+Current Level: High School
+Status: Senior
+Goal: Sign with a college program
+
+At this stage:
+She is not visible to coaches
+She is not in the Prospect Network
+She has no recruiting materials yet
+She just has access to the Recruiting Platform.=
+
+Step 2: Lani Requests a Prospect Evaluation (Paid Service)
+Lani requests a Prospect Evaluation.
+She completes the PE Intake, providing:
+identity and position
+academic standing
+recruiting status
+evaluation timing (post‑season)
+6 full‑game films from her senior season
+This is important:
+No highlights
+No stats
+No hype
+Just real game film
+The intake exists only to prepare the evaluator.
+
+Step 3: Prospect Evaluator Reviews the Film
+A women’s basketball Prospect Evaluator (PE) is assigned.
+The PE:
+watches film from early, mid, and late season
+observes role consistency
+tracks decision‑making, effort, defensive value
+notes how Lani impacts the game without dominating usage
+What the PE sees:
+Lani is not a high‑volume scorer
+She defends well on the ball
+She moves without the ball
+She communicates
+She plays within structure
+She would struggle in a primary‑creator role
+She fits better as a connector / defensive guard
+This is not good or bad. It’s transparency.
+
+Step 4: Prospect Card Is Created
+The evaluation produces a verified Prospect Card.
+Lani’s Prospect Card now shows:
+Role: Defensive‑minded guard / connector
+Impact: On‑ball defense, spacing, decision‑making
+Fit: Programs that value defense, IQ, and role transparency
+Season context: Limited offensive usage, consistent defensive responsibility
+Film: Full‑game links
+Verification: Evaluator‑verified, QA complete
+This is the first time Lani sees herself described in college‑level language.
+
+Step 5: Lani Uses the Program Database
+Before being seen by coaches, Lani prepares.
+She opens the Program Database and starts exploring:
+JUCO programs
+NAIA programs
+D3 programs
+She searches keywords from her Prospect Card like:
+“defensive guard”
+“development”
+“JUCO friendly”
+She reads coach‑entered Program Accounts and starts to realize:
+some programs would never fit her
+others make immediate sense
+She saves several programs to her Best‑Fit list.
+This list is private. Coaches cannot see it.
+
+Step 6: Lani Prepares Outreach
+Using the platform’s outreach guidance, Lani:
+drafts emails aligned with her Prospect Card
+stops overselling herself
+stops asking vague questions
+starts introducing herself with transparency
+Instead of:
+
+“I’m a hardworking guard who can do it all”
+She now writes:
+
+“I’m a defensive‑minded guard who adds value through on‑ball defense, spacing, and decision‑making. I’m best suited for a program that values role transparency and development.”
+
+This alone changes everything.
+
+Step 7: Lani Opts Into the Prospect Network
+When she’s ready, Lani opts in:
+Recruiting Status → Active
+Now:
+Her Prospect Card becomes visible
+Only to verified coaches
+Only inside the Prospect Network
+She is still in control.
+
+Step 8: A Program Discovers Lani
+A JUCO coach is logged into the Prospect Network.
+They are searching for:
+defensive guards
+high‑IQ players
+immediate contributors
+Lani’s Prospect Card appears because:
+her role matches
+her status is active
+her card is current and verified
+The coach looks at her Prospect Card and thinks:
+“She’s not what we usually get recruited — but she fits what we need.”
+
+
+Step 9: Coach Initiates Contact
+The coach reaches out:
+
+email or phone
+The conversation starts with:
+role
+expectations
+development plan
+Not promises.
+
+Step 10: Outcome
+Lani may:
+
+sign with a JUCO
+sign with an NAIA
+or keep conversations going
+
+But regardless of outcome:
+she understands her game
+she knows her fit
+she is no longer guessing
+she is no longer invisible
+And when she commits:
+she toggles Inactive
+her card disappears from the Prospect Network
+the system stays clean
+Why This Matters
+For Lani:
+No false hope
+No pressure to be someone she’s not
+No reliance on hype
+Confidence through transparency
+For coaches:
+No inbox overload
+No misrepresented players
+No guessing based on highlights
+
+For Athlete Replay:
+
+This proves the system works even when recruiting looks “over”
+
+Athlete Background
+Name: (Example) Jordan Reyes
+Sport: Women’s Basketball
+Conference: NWAC
+Academic & Athletic Timeline
+2023–2024: Bellevue Community College
+Redshirted athletically
+1st year academically
+2024–2025: Bellevue Community College
+1st year athletically
+2nd year academically
+2025–2026: Lane Community College
+2nd year athletically
+3rd year academically
+Goal: Transfer to a 4‑year program for the 2026–2027 season.
+Jordan knows:
+she has eligibility
+she has experience
+but her path is non‑linear, and recruiters may misread it
+She wants clarity and wants coaches to understand context, not just stats or assumptions.
+
+Step 1: Athlete Creates Athlete Replay Account
+Jordan signs up and sets her base profile:
+Sport: Women’s Basketball
+Current Level: JUCO (NWAC)
+Academic Standing: 3rd year academically
+Athletic Standing: 2nd year athletically
+Transfer Intent: JUCO → 4‑Year
+Recruiting Status: Actively recruiting
+At this point:
+She is not visible to coaches
+She is not in the Prospect Network
+She only has access to the Recruiting Platform
+
+Step 2: Athlete Requests a Prospect Evaluation
+Jordan requests a Prospect Evaluation.
+She completes the PE Intake, providing:
+current school (Lane CC)
+prior school context (Bellevue CC)
+role history (redshirt → rotation → starter)
+evaluation timing: post‑season
+6 full‑game films:
+2 from Bellevue CC (first playing season)
+2 early season Lane CC
+2 late season Lane CC
+This film selection intentionally shows:
+role growth
+adaptation to a new program
+consistency across environments
+
+Step 3: Prospect Evaluator Reviews the Film
+A women’s basketball Prospect Evaluator is assigned.
+The PE evaluates:
+role stability across two programs
+how Jordan handled a transfer
+defensive reliability
+decision‑making under different systems
+effort and communication
+Key findings:
+Jordan’s production improved after transfer
+Her role became clearer with structure
+She is best suited as a rotation guard with defensive reliability and leadership value
+She fits programs that value experience and maturity over raw upside
+No rankings.
+No “ceiling” language.
+No judgment on the redshirt year.
+
+Step 4: Prospect Card Is Created
+The Prospect Evaluation produces a verified Prospect Card.
+Jordan’s Prospect Card includes:
+clear eligibility context (NWAC → NCAA transfer)
+role summary grounded in film
+season‑over‑season development
+transfer adaptability
+film links tied to each phase
+evaluator verification + QA
+This card tells the whole story without explanation emails.
+
+Step 5: Athlete Uses the Program Database
+Jordan now prepares intentionally.
+She searches the Program Database for:
+D2 and D1 programs
+JUCO‑friendly transfer history
+development‑focused environments
+programs that value experience
+She saves:
+3 D2 programs
+2 mid‑major D1 programs
+1 JUCO backup option
+These go into her Best‑Fit list, which is:
+private
+editable
+not visible to coaches
+
+Step 6: Athlete Prepares Outreach
+Using the Recruiting Platform tools, Jordan:
+drafts outreach emails aligned with her Prospect Card
+clearly explains eligibility and graduation timing
+no longer over‑explains redshirt or transfer decisions
+Her outreach is now:
+professional
+concise
+context‑aware
+
+Step 7: Athlete Opts Into the Prospect Network
+Jordan toggles: Recruiting Status → Active
+This does three things:
+Makes her Prospect Card visible to opted‑in programs
+Signals she is available for 2026–2027
+Prevents outdated film or past roles from misrepresenting her
+
+Step 8: Program Discovers Jordan
+A D2 coach in the Prospect Network searches for:
+experienced guards
+JUCO transfers graduating with AA
+defensive reliability
+Jordan’s Prospect Card appears because:
+her role matches
+her status is active
+her eligibility context is clear
+The coach immediately understands:
+where she’s been
+why she transferred
+what role she fits
+No confusion. No assumptions.
+
+Step 9: Coach Initiates Contact
+The coach:
+reviews the Prospect Card
+watches full‑game film
+reaches out by email or phone
+The conversation starts with:
+role expectations
+development plan
+academic alignment
+Not “explain your past.”
+
+Step 10: Outcome
+Jordan:
+accepts an offer from a 4‑year program
+commits and signs
+She toggles: Recruiting Status → Inactive
+Her Prospect Card:
+remains hers
+is no longer visible
+stays accurate for future reference
+
+Why This Use Case Matters
+For NWAC athletes:
+transfer paths are complex
+context is everything
+redshirts and movement are common
+Athlete Replay:
+normalizes non‑linear paths
+presents eligibility cleanly
+protects athletes from being misread
+saves coaches time
+
+
+Functions
+coaches hate being boxed into someone else’s terminology
+athletes need to find programs without needing “insider language”
+filters must work even when people describe the same thing differently
+Below is the deep “why,” plus how to do it in a clean, scalable way.
+
+1) Why free-text matters (coach adoption)
+Coaches don’t naturally think in dropdowns. They think in phrases like:
+“defense travels”
+“we’re balanced”
+“we need shooting”
+“we’re young, need leaders”
+“JUCO transfers welcome”
+If you force them into rigid tags, two things happen:
+low completion rates (they won’t fill it out)
+misrepresentation (they select the “closest” tag, not the truth)
+Free-text lets coaches describe their program in their real voice. That increases:
+trust
+buy-in
+accuracy
+update frequency (they’ll actually revise it)
+That’s your moat: coach-owned program identity.
+
+2) Why search matters (athlete empowerment)
+Your audience (JUCO + HS athletes) doesn’t always know the “correct recruiting vocabulary.” But they do know how they play and what they want:
+They’ll search:
+“defensive minded”
+“development”
+“JUCO friendly”
+“need a point guard”
+“3 point shooting”
+“team first”
+“accountability”
+If your Program Database works like a document (CTRL+F mindset), athletes can find what they need without needing to decode your tag system.
+This is how you keep it anti pay-to-win:
+knowledge becomes accessible
+discovery becomes searchable
+athletes don’t need gatekeepers
+
+3) Why lightweight mapping matters (so search doesn’t break)
+Free-text alone creates a problem: people use different words for the same thing.
+Example:
+“defense-first”
+“defensive minded”
+“we hang our hat on defense”
+“lockdown team” All mean the same general identity.
+If you do nothing, athletes searching “defensive minded” might miss programs that wrote “defense-first.”
+Lightweight mapping solves that without forcing rigid tags.
+Think of it as:
+synonyms + normalization, not “classification.”
+
+The Smartest Structure (Simple but powerful)
+A) Keep a few structured fields (only what must be structured)
+These should be dropdowns because they’re factual and power basic filtering:
+Level (JUCO / D3 / D2 / D1 / NAIA)
+Region (PNW, etc.)
+Transfer openness (Yes / Selective / No)
+Recruiting status (Active / Not recruiting)
+Roles needed (as free-text but in a dedicated field)
+Everything else = free-text.
+
+B) Make the rest searchable free-text fields
+Instead of tags, use short coach text fields with character limits so it stays clean:
+Program identity (max 250 chars)
+Program values (max 150 chars)
+Player types that succeed here (max 200 chars)
+Roles currently needed (max 200 chars)
+Notes for recruits (max 250 chars)
+This forces clarity and prevents essay dumps.
+
+C) Add lightweight mapping behind the scenes
+This is the part that makes search actually work.
+Step 1: Normalize text automatically
+When a coach saves their profile, your system:
+lowercases
+removes punctuation
+trims repeated whitespace
+This makes search consistent.
+Step 2: Synonym mapping (small dictionary)
+You maintain a small synonym list that grows over time:
+Examples:
+“defense-first” → defensive minded
+“team-first” → team first
+“JUCO transfers welcome” → JUCO friendly
+“high motor” → high effort
+This is not visible. It just helps search return better results.
+Step 3: Suggested terms, not forced tags
+If a coach types “defense-first,” you can quietly show:
+“This aligns with: Defensive-minded” They can ignore it. You’re not changing their words.
+
+How filtering/search works in the app (exact behavior)
+Athlete experience: “Search + narrow”
+Athletes should be able to:
+Search bar (keyword/phrase)
+Search across program identity + needs + values fields
+Example: “JUCO friendly defensive”
+Basic filters
+Level (JUCO / 4-year)
+Region
+Recruiting status
+Saved shortlist (“Best-Fit list”)
+Save programs
+Add private notes
+That’s it. No complex tag trees.
+
+Coach experience: “Write naturally, still discoverable”
+Coaches fill out their program profile like they’re writing a scouting blurb. They don’t worry about tags. Your system makes it searchable.
+This is why adoption will be higher.
+
+Why this is important for PNW + JUCO MVP specifically
+JUCO recruiting is fast, messy, and resource-limited. Coaches:
+don’t want extra admin
+don’t want to learn another taxonomy
+do want players who fit immediately
+Free-text + search gives them:
+quick program setup
+quick player discovery
+fewer mismatched emails
+Athletes get:
+real program clarity
+less guessing
+stronger outreach confidence
+
+The biggest mistake to avoid
+Do not turn lightweight mapping into “Athlete Replay assigns identity.”
+Your language should always be:
+“coach-entered”
+“coach-defined”
+“searchable”
+“standardized for clarity”
+Not:
+“we classify programs”
+“we label your system”
+“we determine fit”
+That’s how you keep trust.
+
+A concrete example (how it looks)
+Coach enters (free-text):
+Free‑text + mapping + search is not just for Program Profiles.
+It also powers how Program Profiles connect to Prospect Cards inside the Prospect Network.
+So the mapping layer becomes the “translator” between:
+what coaches type (needs, identity, values)
+and what Prospect Cards contain (role, impact, fit language)
+Below is the cleanest way to think about it and implement it without turning it into a complicated tagging system.
+
+1) What is being “mapped” across the two sides
+Program side (coach-entered free text)
+Example fields:
+Program identity: “Balanced team. Defense and decision-making matter.”
+Roles needed: “High 3P% SG, pass-first PG, lengthy SF.”
+Values: “accountability, team-first, development.”
+Prospect Card side (PE-authored language + athlete context)
+Example fields:
+Role summary: “Pass-first guard, low turnover, organizes offense.”
+Impact: “Strong on-ball defense, makes simple reads, keeps pace controlled.”
+Fit signals: “Best in balanced, defense-minded environments.”
+Notes: “Catch-and-shoot capable; not a high-volume creator.”
+The mapping is simply making sure the language overlaps even when the words differ.
+
+2) The practical mechanism: “Search index terms” for both objects
+Think of it like this:
+Every Program Profile generates a “search index” (a bag of terms)
+Every Prospect Card also generates a “search index”
+The Prospect Network search uses those indexes to connect needs to cards
+A) Program Profile search index includes:
+raw words from coach fields (identity, roles needed, values)
+normalized versions (lowercase, remove punctuation)
+mapped synonyms (lightweight)
+B) Prospect Card search index includes:
+key phrases from the PE write-up (role, impact, fit)
+position and level context (JUCO, HS, class year)
+mapped synonyms (lightweight)
+optional athlete-entered descriptors (not hype)
+This is not a “tag system.”
+It is searchable text plus a small synonym bridge.
+
+3) How it connects inside Prospect Network (the actual workflow)
+Coach workflow
+A coach does not need “matching.” They need fast discovery.
+So the coach either:
+Option 1: Searches directly
+Coach types: “pass first PG”
+System expands that to include:
+pass-first
+distributor
+facilitator
+primary passer
+low turnover guard
+Then returns Prospect Cards whose index includes any of those phrases.
+Option 2: Uses their own Program Profile as a “needs query”
+This is the part you were asking for.
+When a coach opens their Program Profile, they can click:
+“Find athletes like this”
+The system uses the coach’s “Roles Needed” and “Identity” text as the query.
+So:
+“High 3P% SG”
+“pass-first PG”
+“lengthy SF” becomes a search query against Prospect Card indexes.
+This is how program free-text maps to Prospect Cards.
+
+4) Your example, fully connected
+Program entered:
+Identity: “Balanced team. Defense and decision-making matter. We need shooting and leaders.”
+Roles needed: “High 3P% SG, pass-first PG, lengthy SF.”
+Athlete’s Prospect Card (PE-authored) includes:
+“Pass-first guard”
+“Connector”
+“Decision-making”
+“Low turnover”
+“Defensive-minded”
+“Balanced environment fit”
+Coach opens Prospect Network and clicks:
+Search using my needs
+Result:
+The athlete appears because:
+“pass-first PG” maps to “pass-first guard / distributor”
+“defense and decision-making” maps to “defensive-minded / decision-making”
+“balanced” is a direct match
+role language overlaps
+This is not “matching.”
+It is “needs-based search.”
+
+5) Why this matters (and why it’s better than hard tags)
+It respects coach voice
+Coaches don’t need to learn Athlete Replay’s vocabulary. They write naturally.
+It keeps filters powerful without being complicated
+Athletes can still search like a document:
+“JUCO friendly”
+“development”
+“defensive minded”
+“needs PG”
+It keeps the Prospect Card as the single source of truth
+You are not connecting coaches to random athlete profiles. You are connecting them to verified Prospect Cards.
+This preserves credibility.
+
+6) The minimum mapping dictionary you actually need (MVP)
+You do not need hundreds of mappings.
+Start with 20–40 common synonym groups per sport.
+Example groups for WBB:
+pass-first = distributor, facilitator, playmaker (non-scoring)
+3-and-D = shooter + defender, spacing guard/wing
+defensive-minded = defense first, lockdown, stops
+lengthy wing = long, versatile wing, rangy
+leader = vocal, floor general, steady
+That’s enough to make search feel “smart” without being AI.
+
+7) How you explain this simply on the product page
+Here is copy you can use:
+“Coaches describe their program in their own words. Athletes are evaluated in coach-ready language. Athlete Replay makes both sides searchable through keyword search and lightweight synonym mapping, so programs can find the right fits without forcing anyone into a rigid tag system.”
+
+8) One clean rule to lock for your builders
+If you want this to stay simple:
+Only map synonyms for:
+roles
+identity (defensive-minded, balanced, development-focused)
+common recruiting terms (JUCO-friendly, leadership)
+Do not map tactics or schemes
+Do not create fit scores
+Do not auto-label programs
+That keeps it consistent with your “surface-level” philosophy.
+
+Use 3 layers of search, in this order:
+Exact phrase match (highest quality)
+Mapped concept match (synonym bridge)
+Keyword match (broad fallback)
+That gives:
+precision when possible
+flexibility when phrasing differs
+coverage when users type loosely
+
+
