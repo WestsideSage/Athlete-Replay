@@ -19,6 +19,22 @@ This revision folds in `docs/Additional_MVP_docs.rtf`, which introduced four fir
 
 One explicit reversal from the prior draft: __fit scores are out\.__ The internal `fitScore` field in the old §8\.3 is removed\. Fit is expressed through reasons in the coach\-readable copy, never as a number\.
 
+## __0\.2 Implementation status note \(2026\-04\-16\)__
+
+The repository has already completed the Phase A schema reconciliation that this document originally described as future work:
+
+- `programs` has been migrated to the revised free\-text shape in §8\.3
+- `prospect_cards` now exists
+- `outreach_records` now exists and replaces the old `ProspectMatch` idea
+- query layers and test coverage exist for all three objects
+
+What has __not__ happened yet:
+
+- the athlete intake UI is still a narrow early version, not the full multi\-step draft flow described for Session 2
+- there is still no evaluator authoring UI for Prospect Cards
+- there is still no Coach Preview Page
+- coach search / coach login / Prospect Network remain out of scope for the current build
+
 # __1\. The core consensus from three reviews__
 
 All three reviewers landed in nearly the same place\. The headline is: the instinct is right, the founder\-market fit is real, and the recruiting\-first sequencing is correct — but the launch story is too broad, the coach side is hand\-waved, the operations are heavier than the docs admit, and there are no success metrics\. Six points showed up in every single review:
@@ -350,7 +366,7 @@ Three deliberate differences from the old `ProspectMatch`:
 - __No auto\-classification\.__ The record is populated by the founder \(or, later, by a coach acting in the Prospect Network\), not by a matching engine\.
 - __Renamed__ from `ProspectMatch` to `OutreachRecord` to stop implying a computed match\. This object is a coach\-side log, not a system verdict\.
 
-*Downstream:* `src/db/schema/TODO.md` still references the old `ProspectMatch.fitScore (1-100)` field\. That TODO should be rewritten to describe `OutreachRecord` when Session 2 lands\. Not in scope for this doc update\.
+*Downstream:* this repository has already rewritten the old `ProspectMatch` TODO and implemented `OutreachRecord` in the schema/query layer\. Keep future work focused on workflow and UI, not redoing the naming cleanup\.
 
 # __9\. Search, matching, and the Prospect Network__
 
@@ -463,8 +479,8 @@ Most of these are good ideas in the abstract\. None of them belong in a launch p
 
 Order of operations for working with Sonnet:
 
-- __Session 1 — COMPLETE\.__ Next\.js 15 \+ TypeScript \+ Drizzle \+ Neon scaffold\. Athletes \+ Programs schemas, CRUD query layers, 10 passing smoke tests, Sentry \+ PostHog wired\. Three commits on `master`\. The `programs` schema still reflects the pre\-revision model \(structured `positionsNeeded`, `playStyle` tags, etc\.\) — it will need a migration in Session 2 or 3 to match §8\.3\. The deferred `ProspectMatch` TODO should be rewritten as `OutreachRecord` \(§8\.4\) when it gets touched\.
-- __Session 2 — next up\.__ Build the Athlete Intake form against the revised schema split \(§8\.1 self\-authored, §8\.2 Prospect Card is evaluator\-only and not in the athlete\-facing intake\)\. Multi\-step form, save\-as\-you\-go, file uploads for film links and transcripts\. This is the most important UI in the entire MVP\. Reconcile the schema drift from Session 1 at the start — probably via a second migration that renames `ProspectMatch`\-related items and adds the `prospect_cards` table\.
+- __Session 1 — COMPLETE\.__ Next\.js 15 \+ TypeScript \+ Drizzle \+ Neon scaffold landed\. The later Phase A reconciliation is also complete: `programs` now matches the revised free\-text model, `prospect_cards` and `outreach_records` exist, and the old `ProspectMatch` framing is gone from the schema/query layer\.
+- __Session 2 — next up\.__ Build the Athlete Intake form against the revised schema split \(§8\.1 self\-authored, §8\.2 Prospect Card is evaluator\-only and not in the athlete\-facing intake\)\. Multi\-step form, save\-as\-you\-go, file uploads for film links and transcripts\. This is the most important UI in the entire MVP\.
 - __Session 3 — Prospect Card authoring UI \(evaluator\-only\)\.__ Internal tool for the founder / future evaluators to write Cards against submitted intakes, with a draft → QA → published flow matching §8\.2 `visibility`\.
 - __Session 4 — Coach Preview Page\.__ Server\-rendered, mobile\-first, no JS bloat, opens from a signed link with no auth\. This is the second most important UI, and it renders only a Prospect Card, never the raw Athlete account\.
 - __Session 5 — Stripe Checkout__ for the $249 Prospect Package tier and a basic admin view where the founder can see all submitted intakes and update their workflow status\.

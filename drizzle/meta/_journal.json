@@ -8,6 +8,20 @@
       "when": 1775776608209,
       "tag": "0000_initial",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1776380499715,
+      "tag": "0001_phase_a",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1776381594670,
+      "tag": "0002_intake_drafts_phase_b",
+      "breakpoints": true
     }
   ]
 }

@@ -1,5 +1,7 @@
 # Session 1 Scaffold Implementation Plan
 
+> Historical note: this file predates the Phase A schema reconciliation. It still describes the old `programs` shape and `ProspectMatch` TODO. Use it only as implementation history, not as the current source of truth.
+
 > **For Claude:** REQUIRED SUB-SKILL: Use superpowers:executing-plans to implement this plan task-by-task.
 
 **Goal:** Scaffold Next.js 15 + TypeScript + Drizzle + Neon data layer — typed schemas, committed migration SQL, query functions, and passing smoke tests — so Sessions 2–4 have a typed foundation.

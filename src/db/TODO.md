@@ -1,8 +1,15 @@
-# ProspectMatch — deferred to Session 2
+# Data Layer Follow-Up Notes
 
-The `ProspectMatch` table (Section 8.3 of the MVP doc) is not in Session 1 scope.
-No caller exists yet. Add it in Session 2 when the intake form is built and there
-is something to match against.
+Phase A is complete:
 
-Fields: athleteId, programId, fitScore (1-100, internal only), fitReasons (string[]),
-outreachStatus enum('not_sent','drafted','sent','responded','passed'), notes.
+- `programs` now uses the revised free-text + structured-field model
+- `prospect_cards` exists as the evaluator-authored coach-facing object
+- `outreach_records` exists as the founder-managed outreach log
+
+Remaining follow-up work:
+
+- Build the evaluator-facing Prospect Card authoring workflow on top of `prospect_cards`
+- Decide whether `Program.level` should stay open text or tighten into a controlled enum once real data-entry patterns exist
+- Add higher-level workflow/admin queries once the founder dashboard exists
+- Revisit `outreach_records` history if one athlete/program pair needs multiple outreach cycles over time
+- Repair Drizzle snapshot metadata so future schema diffs are reliable

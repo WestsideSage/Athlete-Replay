@@ -1,5 +1,7 @@
 # Athlete Replay — Session 1 Scaffold Design
 
+> Historical note: this file predates the Phase A schema reconciliation. It still reflects the old `programs` shape and `ProspectMatch` terminology. Use it only as implementation history, not as the current source of truth.
+
 **Date:** 2026-04-09
 **Session:** 1 of N (per Section 12 of `docs/Athlete_Replay_MVP_v2_Synthesized.md`)
 **Scope:** Project skeleton and data layer only — no UI, no auth, no payments.

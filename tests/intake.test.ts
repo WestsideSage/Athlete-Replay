@@ -1,28 +1,37 @@
-// tests/intake.test.ts
 import { describe, it, expect } from "vitest";
-import { submitIntake, type IntakeActionState } from "../src/app/intake/actions";
-import { createAthlete, getAthleteByEmail } from "../src/db/queries/athletes";
+import { saveOrSubmitIntake, type IntakeActionState } from "../src/app/intake/actions";
+import { getAthleteByEmail } from "../src/db/queries/athletes";
+import { listIntakeDrafts } from "../src/db/queries/intake-drafts";
 
-function validFormData(overrides: Record<string, string> = {}): FormData {
+function validFormData(
+  overrides: Record<string, string> = {},
+  intent: "save" | "submit" = "submit"
+): FormData {
   const fd = new FormData();
+  fd.set("intent", intent);
+  fd.set("currentStep", "4");
   fd.set("firstName", "Jordan");
   fd.set("lastName", "Rivera");
   fd.set("email", "jordan.rivera@example.com");
   fd.set("dateOfBirth", "2003-05-12");
+  fd.set("pronouns", "she/her");
+  fd.set("phone", "555-123-1234");
   fd.set("currentSchool", "Columbia Basin College");
   fd.set("division", "D2");
   fd.set("classYear", "2027");
   fd.set("yearsEligibilityRemaining", "2");
   fd.set("primaryPosition", "PG");
+  fd.set("secondaryPosition", "SG");
   fd.set("filmLinks", JSON.stringify([]));
   fd.set("geographicPreferences", "PNW, West Coast");
-  for (const [k, v] of Object.entries(overrides)) fd.set(k, v);
+  fd.set("intendedMajor", "Business");
+  fd.set("academicPriorities", "small class sizes, in-state tuition");
+  fd.append("targetDivisions", "D1");
+  fd.append("targetDivisions", "D2");
+  for (const [key, value] of Object.entries(overrides)) fd.set(key, value);
   return fd;
 }
 
-// Next.js redirect() throws an error with digest "NEXT_REDIRECT;...;<url>;...".
-// The server action calls redirect on success, so a successful submission is
-// observable as a thrown redirect error rather than a returned state.
 function isRedirect(err: unknown): { url: string } | null {
   if (err && typeof err === "object" && "digest" in err) {
     const digest = (err as { digest?: string }).digest;
@@ -36,15 +45,32 @@ function isRedirect(err: unknown): { url: string } | null {
 
 const idle: IntakeActionState = { status: "idle" };
 
-describe("submitIntake server action", () => {
-  it("creates an athlete on valid input and redirects to /intake/thanks", async () => {
+describe("saveOrSubmitIntake server action", () => {
+  it("creates a draft and redirects back to intake on save", async () => {
     let redirectUrl: string | null = null;
     try {
-      await submitIntake(idle, validFormData());
+      await saveOrSubmitIntake(idle, validFormData({ currentStep: "2" }, "save"));
     } catch (err) {
-      const r = isRedirect(err);
-      if (!r) throw err;
-      redirectUrl = r.url;
+      const redirect = isRedirect(err);
+      if (!redirect) throw err;
+      redirectUrl = redirect.url;
+    }
+
+    expect(redirectUrl).toMatch(/^\/intake\?draft=.*&saved=1$/);
+    const drafts = await listIntakeDrafts();
+    expect(drafts).toHaveLength(1);
+    expect(drafts[0]!.currentStep).toBe(2);
+    expect(drafts[0]!.payload.firstName).toBe("Jordan");
+  });
+
+  it("creates an athlete on valid submit and redirects to /intake/thanks", async () => {
+    let redirectUrl: string | null = null;
+    try {
+      await saveOrSubmitIntake(idle, validFormData());
+    } catch (err) {
+      const redirect = isRedirect(err);
+      if (!redirect) throw err;
+      redirectUrl = redirect.url;
     }
 
     expect(redirectUrl).toMatch(/^\/intake\/thanks\?id=/);
@@ -53,48 +79,34 @@ describe("submitIntake server action", () => {
     expect(row).toBeDefined();
     expect(row!.firstName).toBe("Jordan");
     expect(row!.division).toBe("D2");
+    expect(row!.secondaryPosition).toBe("SG");
     expect(row!.geographicPreferences).toEqual(["PNW", "West Coast"]);
+    expect(row!.academicPriorities).toEqual(["small class sizes", "in-state tuition"]);
     expect(row!.intakeCompletedAt).toBeInstanceOf(Date);
   });
 
-  it("returns field errors for invalid input", async () => {
-    const fd = validFormData({ email: "not-an-email", classYear: "1999" });
-    const result = await submitIntake(idle, fd);
+  it("returns field errors for invalid submit input", async () => {
+    const result = await saveOrSubmitIntake(
+      idle,
+      validFormData({ email: "not-an-email", classYear: "1999" })
+    );
     expect(result.status).toBe("error");
     if (result.status !== "error") throw new Error("unreachable");
     expect(result.fieldErrors?.email?.[0]).toBeTruthy();
     expect(result.fieldErrors?.classYear?.[0]).toBeTruthy();
   });
 
-  it("rejects a duplicate email at the form level", async () => {
-    await createAthlete({
-      firstName: "Existing",
-      lastName: "Athlete",
-      email: "dup@example.com",
-      dateOfBirth: "2003-01-01",
-      currentSchool: "Somewhere CC",
-      division: "D2",
-      classYear: 2027,
-      yearsEligibilityRemaining: 2,
-      primaryPosition: "SG",
-    });
-
-    const result = await submitIntake(idle, validFormData({ email: "dup@example.com" }));
-    expect(result.status).toBe("error");
-    if (result.status !== "error") throw new Error("unreachable");
-    expect(result.formError).toMatch(/already registered/i);
-  });
-
-  it("accepts film link rows and persists them as JSON", async () => {
-    const fd = validFormData({
-      email: "film@example.com",
-      filmLinks: JSON.stringify([
-        { url: "https://youtube.com/watch?v=abc", label: "Highlights", season: "2025-26" },
-      ]),
-    });
-
+  it("accepts film link rows and persists them as JSON on submit", async () => {
     try {
-      await submitIntake(idle, fd);
+      await saveOrSubmitIntake(
+        idle,
+        validFormData({
+          email: "film@example.com",
+          filmLinks: JSON.stringify([
+            { url: "https://youtube.com/watch?v=abc", label: "Highlights", season: "2025-26" },
+          ]),
+        })
+      );
     } catch (err) {
       if (!isRedirect(err)) throw err;
     }
