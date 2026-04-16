@@ -9,6 +9,11 @@ export async function getAthleteById(id: string): Promise<Athlete | undefined> {
   return result[0];
 }
 
+export async function getAthleteByEmail(email: string): Promise<Athlete | undefined> {
+  const result = await db.select().from(athletes).where(eq(athletes.email, email)).limit(1);
+  return result[0];
+}
+
 export async function listAthletes(opts?: {
   limit?: number;
   offset?: number;
